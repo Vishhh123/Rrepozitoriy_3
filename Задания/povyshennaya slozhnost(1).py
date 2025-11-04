@@ -14,7 +14,7 @@ if __name__ == "__main__":
     result = a
 
     while abs(a) > eps:
-        a = a * (-x * x) / ((2 * n + 1) * (2 * n + 2))
+        a = a * (-x * x) / ((2 * n) * (2 * n + 1) * (2 * n + 2))
         result = a + result
         n += 1
 
