@@ -11,7 +11,7 @@ if __name__ == '__main__':
 
     a = x
     S = a
-    n = 1
+    n = 0
 
     while math.fabs(a) > EPS:
         a *= (-1) * x**2 * ((2 * n + 1) / ((2 * n + 3) ** 2 * (2 * n + 2)))
