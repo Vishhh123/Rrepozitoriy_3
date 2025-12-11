@@ -11,12 +11,12 @@ if __name__ == '__main__':
 
     a = x
     S = a
-    k = 1
+    n = 1
 
     while math.fabs(a) > EPS:
-        a *= -x * x * (2 * k - 1) / ((2 * k + 1) ** 2 * (2 * k))
+        a *= (-1) * x**2 * ((2 * n + 1) / ((2 * n + 3) ** 2 * (2 * n + 2)))
         S += a
-        k += 1
+        n += 1
 
     print(f"Si({x}) = {S}")
 
